@@ -1,7 +1,7 @@
 Điêu khắc lông mày tuy chỉ là kỹ thuật đơn giản nhưng nếu thực hiện ở những cơ sở mới mọc, chưa được cấp phép hoặc chưa đủ điều kiện hoạt động thì dễ dẫn tới những rủi ro, biến chứng khôn lường. Dưới đây là những hậu quả khi điêu khắc lông mày ở địa chỉ kém chất lượng:
 ![](https://thucucclinics.com/wp-content/uploads/2017/12/hau-qua-khi-dieu-khac-long-may-o-dia-chi-kem-chat-luong-1.jpg)
 Không lên màu mực
-Đây là hệ quả đầu tiên nếu áp dụng phun xăm lông mày ở địa chỉ thiếu uy tín. Bởi vì nếu cơ sở thẩm mỹ sử dụng mực xăm kém chất lượng, không rõ nguồn gốc hoặc đội ngũ bác sĩ không có gu thẩm mỹ cao dẫn tới lựa chọn màu mực lệch pha màu da, màu mắt, màu tóc thì chẳng những sau khi áp dụng, mực xăm lên màu như ý mà còn nhợt nhạt, khiến lông mày sạm mày, kém sắc, không đạt thẩm mỹ.
+Đây là hệ quả đầu tiên nếu áp dụng phun xăm lông mày ở địa chỉ thiếu uy tín. Bởi vì nếu cơ sở thẩm mỹ sử dụng mực xăm kém chất lượng, không rõ nguồn gốc hoặc đội ngũ bác sĩ không có gu thẩm mỹ cao dẫn tới lựa chọn màu mực lệch pha màu da, màu mắt, màu tóc thì chẳng những sau khi áp dụng, mực xăm lên màu như ý mà còn nhợt nhạt, khiến lông mày sạm mày, kém sắc, không đạt thẩm mỹ.và [diêu khắc lông mày không nên ăn mực](https://www.linkedin.com/pulse/%C4%91i%C3%AAu-kh%E1%BA%AFc-ch%C3%A2n-m%C3%A0y-kh%C3%B4ng-%C4%83n-m%E1%BB%B1c-thammy-thucucdep/?published=t)
 
 
 Cơ sở kém chất lượng sử dụng mực xăm kém chất lượng khiến điêu khắc lông mày không lên màu hoặc điêu khắc lông mày sau khi bong bị mờ
@@ -21,7 +21,7 @@ Bên cạnh những biểu hiện như sưng ngứa, tấy đỏ hoặc chảy m
 Nguy cơ nhiễm trùng tại chỗ và để lại sẹo vô cùng nguy hiểm
 Lây các bệnh truyền nhiễm thông qua đường máu
 ![](https://thucucclinics.com/wp-content/uploads/2017/12/hau-qua-khi-dieu-khac-long-may-o-dia-chi-kem-chat-luong-3.jpg)
-Hầu hết các cơ sở mọc chui, thiếu uy tín đều sử dụng thiết bị và máy móc phun xăm cũ kỹ chưa được tiệt trùng. Đồng thời đội ngũ kỹ thuật viên cũng chưa được đào tạo bàn bản về điều kiện y tế bắc buộc nên không có kiến thức để xử lý các bệnh lây nhiễm thông qua đường máu. Chưa kể tới trưởng hợp nhiều cơ sở chỉ dùng một đầu mũi kim lăn cho nhiều trường hợp nên khả năng mắc phải các bệnh nguy hiểm giang mai, HIV, viêm gan B,C...cũng là lưu ý không thể bỏ qua.
+Hầu hết các cơ sở mọc chui, thiếu uy tín đều sử dụng thiết bị và máy móc phun xăm cũ kỹ chưa được tiệt trùng. Đồng thời đội ngũ kỹ thuật viên cũng chưa được đào tạo bàn bản về điều kiện y tế bắc buộc nên không có kiến thức để xử lý các bệnh lây nhiễm thông qua đường máu. Chưa kể tới trưởng hợp nhiều cơ sở chỉ dùng một đầu mũi kim lăn cho nhiều trường hợp nên khả năng mắc phải các bệnh nguy hiểm giang mai, HIV, viêm gan B,C...cũng là lưu ý không thể bỏ qua.[xem thêm ](https://thucucclinics.com/tong-hop-kien-thuc-can-biet-khi-co-y-dinh-dieu-khac-long-may/)
 
 Trên đây là những hậu quả khi điêu khắc lông mày ở địa chỉ kém chất lượng. Tuy nhiên, những rủi ro nêu trên hoàn toàn có thể khắc phục được nếu thực hiện ở những địa chỉ uy tín, đã được Bộ Y tế cấp phép hoạt động. Trong đó, Thu Cúc Clinics - Thương hiệu uy tín từ năm 1996 đang trở thành địa chỉ phun xăm thẩm mỹ được đông đảo chị em phụ nữ Việt tin tưởng lựa chọn.
 
